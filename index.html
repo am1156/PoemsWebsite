@@ -388,6 +388,132 @@
     }
 
     footer{color:var(--muted); font-size:12px; padding-top:14px}
+  /* ==========================================
+   MOBILE POETRY READING OPTIMISATION
+   ========================================== */
+
+@media screen and (max-width: 768px) {
+
+  /* Use the available phone screen width */
+  main.wrap {
+    padding: 10px;
+    width: 100%;
+  }
+
+  /* Remove decorative image to prioritise reading */
+  .stickyLeft {
+    display: none;
+  }
+
+  /* Give the poem the full available width */
+  .pageLayout {
+    display: block;
+    width: 100%;
+  }
+
+  .rightPane {
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* Reduce card margins and padding */
+  .card {
+    padding: 12px;
+    border-radius: 14px;
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* Main poem reading area */
+  .poem {
+    font-family:
+      "Noto Sans Tamil",
+      "Latha",
+      "Nirmala UI",
+      sans-serif !important;
+
+    font-size: 19px !important;
+    line-height: 1.9 !important;
+
+    padding: 14px 10px !important;
+
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+
+    white-space: pre-wrap !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+
+    box-sizing: border-box;
+    overflow-x: auto;
+  }
+
+  /* Preserve readable spacing within poem content */
+  .poem p {
+    margin-top: 0;
+    margin-bottom: 1.2em;
+  }
+
+  .poem img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Make poem headings readable */
+  .poem .big-center {
+    font-size: 1.15em;
+    line-height: 1.8;
+  }
+
+  /* Make the navigation easier to use */
+  .topbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .brand {
+    min-width: 0;
+  }
+
+  .navRow {
+    justify-content: flex-start;
+    gap: 6px;
+  }
+
+  .menu > button,
+  .menu > a {
+    font-size: 13px;
+    padding: 9px 11px;
+  }
+
+  /* Keep dropdowns inside the phone screen */
+  .dropdown {
+    left: 0;
+    right: auto;
+    max-width: calc(100vw - 24px);
+    width: 320px;
+  }
+
+  /* Prevent cards and content from overflowing */
+  * {
+    max-width: 100%;
+  }
+}
+
+/* Smaller phones */
+@media screen and (max-width: 380px) {
+  .poem {
+    font-size: 18px !important;
+    line-height: 1.85 !important;
+    padding: 12px 8px !important;
+  }
+
+  .card {
+    padding: 9px;
+  }
+}
   </style>
 </head>
 
